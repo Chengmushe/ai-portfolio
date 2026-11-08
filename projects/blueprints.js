@@ -1,0 +1,25 @@
+/* Page architecture is drawn from the supplied 2026-11-02 reproduction document. */
+window.PROJECT_BLUEPRINTS={
+platform:{icon:'◈',accent:'#8a74ff',audience:'企业员工 / 管理员',pages:[['工作台','获授权的业务应用入口','application'],['模型网关','模型、渠道、分组与令牌路由','settings'],['权限中心','人员、资源和角色范围','access'],['知识与聊天','知识源、片段及对话','knowledge'],['DTC 周报','周报内容及修订','report'],['调用审计','用量、请求与结果记录','activity']]},
+ask:{icon:'✦',accent:'#72c6a9',audience:'业务分析人员',pages:[['问数会话','中文提问、追问和会话侧栏','chat'],['口径澄清','指标、维度和范围确认','clarify'],['查询确认','高风险或明细查询授权','confirm'],['答案与证据','KPI、表格、图表、SQL 证据','result'],['Data Skills','业务语义与已核实查询','skills'],['模板与反馈','附件、答案评价与 VOC Word','feedback']]},
+'voc-service':{icon:'◉',accent:'#eea58d',audience:'客服 / 产品分析人员',pages:[['反馈问答','隔离快照上的客户反馈查询','chat'],['固定报告','按周期、系列和站点设定范围','report'],['快照与口径','三表数据就绪和去重口径','data'],['证据与产物','冻结事实及 Word 下载','result']]},
+aigc:{icon:'✳',accent:'#c8a7ff',audience:'设计 / 内容团队',pages:[['图片创作','提示词、模型和输出参数','image'],['视频创作','文本、首帧、首尾帧与参考模式','video'],['素材库','参考文件、提示词和标签','assets'],['生成任务','队列、进度、失败和产物','jobs']]},
+'voc-tagger':{icon:'▤',accent:'#f0b37c',audience:'VOC 复核人员',pages:[['反馈录入','评论、退款和工单原文','input'],['标签候选','正式标签树和 JEV 选择','labels'],['证据与字段','情绪、部位、频率和定位','evidence'],['人工复核','纠正、恢复和审核状态','review']]},
+qms:{icon:'▦',accent:'#8cc4db',audience:'资料负责人 / 管理员',pages:[['工作台','任务与待办总览','overview'],['资料目录','公司、模块、分类与资料项','catalog'],['周期任务','分工、周期和任务生成','tasks'],['我的提交','电子件及纸质交付','submission'],['确认归档','退回、版本与审核事件','archive'],['存储异常','归档与 NAS 同步分离','storage']]},
+nas:{icon:'⇄',accent:'#77bcd5',audience:'内网归档代理 / 查看者',pages:[['交付队列','领取已归档的最新文件版本','queue'],['NAS 传输','原提交人账号与文件回执','transfer'],['内网读取','查看者身份、预览和下载','read'],['同步异常','租约、重试与阻断状态','errors']]},
+dmr:{icon:'▣',accent:'#a5c6ff',audience:'量产资料 / 文控人员',pages:[['工作台','受控资料和待办概况','overview'],['批量录入','文件解析与分类候选','batch'],['人工核对','字段、版本和冲突证据','review'],['受控文件','当前有效与历史版本','library'],['异常与日志','问题处理和操作轨迹','logs']]},
+legal:{icon:'◇',accent:'#eda4ad',audience:'供应商准入申请人',pages:[['会话与任务','发起准入流程和会话','session'],['材料收集','证照、账户及资质附件','collect'],['字段核对','主体、银行行与来源证据','review'],['OA 预填','人工确认与审批前草稿','oa'],['任务结果','回执、未知状态与重试边界','result']]},
+ocr:{icon:'▧',accent:'#a5bcf3',audience:'业务系统调用方',pages:[['服务状态','双工作进程及预热结果','health'],['识别请求','文件、页码及格式校验','request'],['结构化结果','文字、坐标与置信度','result'],['局部候选','红色区域补充重识','regions']]},
+translation:{icon:'文',accent:'#c5a7e9',audience:'文档翻译使用者',pages:[['文件上传','Word 文件和语种','upload'],['翻译任务','抽取、翻译和回写进度','jobs'],['结构核对','表格、格式与模板规则','review'],['产物下载','双语 Word、对照 Word、ZIP','download']]},
+reception:{icon:'☺',accent:'#ffae9c',audience:'客服学员 / 训练管理员',pages:[['训练计划','地区、品牌、轮数和任务','plan'],['模拟接待','AI 买家逐轮对话','chat'],['实时提示','SOP、知识引用和建议','coach'],['训练报告','评分、扣分和话术','report'],['组织管理','人员、任务和报告发送箱','admin']]},
+'overseas-qa':{icon:'◎',accent:'#8fb7ff',audience:'海外客服 / 主管',pages:[['会话接入','QuickCEP 会话及消息','inbox'],['正式评分','规则、模型和归责证据','score'],['发现项','原始消息与扣分原因','findings'],['主管复核','正式结论及版本','review'],['申诉改进','复议、决定与改进记录','appeal']]},
+autorecruit:{icon:'▥',accent:'#7cc5b5',audience:'招聘专员 / HR',pages:[['岗位方案','硬门槛和采集条件','jobs'],['候选采集','平台身份与简历快照','capture'],['匹配结果','硬门槛、理由和待核实项','match'],['HR 决策','人工筛选与标签','hr'],['触达队列','二次确认、结果及风险','contact']]},
+meeting:{icon:'▦',accent:'#e7bb8b',audience:'飞书会议申请人',pages:[['自然语言需求','日期、时长、成员与设备','request'],['空闲查询','成员消歧与房间候选','availability'],['确认卡片','一次性预约或取消确认','confirm'],['我的预约','真实日程、取消与抢订','bookings']]},
+amazon:{icon:'◫',accent:'#e7ab86',audience:'活动运营人员',pages:[['活动规则','站点、ASIN 和时间窗口','rules'],['Listing 检查','价格、配送和 Buy Box','checks'],['异常复核','抓取失败重试和二次确认','verify'],['异常台账','结果、证据与合并通知','anomalies']]},
+kol:{icon:'✧',accent:'#e6b49f',audience:'市场 / 授权责任人',pages:[['授权台账','达人、素材与有效期','registry'],['风险提醒','D-3 / D+7 触发','alerts'],['责任进度','知晓、续约与下架','actions'],['周报查询','即将到期及未处理统计','weekly']]},
+bridge:{icon:'⌘',accent:'#9dc5ab',audience:'平台知识管理员',pages:[['同步范围','飞书 Wiki 根节点和授权','scope'],['节点遍历','文档与跳过原因','tree'],['正文片段','Markdown 段落切片','chunks'],['平台交付','片段、来源与同步日志','delivery']]},
+ipl:{icon:'◌',accent:'#d0ace8',audience:'图片审核系统',pages:[['识别请求','图片地址和 IPL / MASK 类型','request'],['模型状态','ONNX 模型版本与就绪','models'],['判定结果','概率、保留码及阈值','result'],['人工复核','不确定样本和证据','review']]},
+caddy:{icon:'⇢',accent:'#94bda5',audience:'网关维护人员',pages:[['路径规则','前缀、尾斜杠和上游','routes'],['请求检查','308 / 代理 / 404 结果','test'],['服务健康','上游可达及静态资源','health'],['TLS 配置','证书、压缩和部署边界','tls']]},
+deploy:{icon:'⌁',accent:'#9ab8e5',audience:'授权运维人员',pages:[['项目注册','运行方式及健康合同','registry'],['部署操作','发布、重启和回滚','operations'],['步骤日志','操作 ID 与事件流','logs'],['发布记录','版本和历史','releases'],['状态健康','进程、服务和就绪','health']]},
+ops:{icon:'◴',accent:'#a7bea9',audience:'值守 / 运维人员',pages:[['观察快照','期望与实际运行状态','observe'],['恢复候选','连续故障和安全门槛','candidate'],['恢复意图','UUID、策略和全局限制','intent'],['回执与冷却','查询、熔断和确认恢复','receipts']]}
+};
